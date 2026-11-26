@@ -1,0 +1,32 @@
+fields:
+  historical_success_gmv:
+    label: 历史累计成功GMV
+    value_type: number
+    operators: [">", ">=", "<", "<=", "="]
+    sql_handler: historical_success_gmv
+  historical_single_success_order_amount:
+    label: 历史单笔成功订单金额
+    value_type: number
+    operators: [">", ">=", "<", "<=", "="]
+    sql_handler: historical_single_success_order_amount
+  historical_success_order_count:
+    label: 历史成功订单数量
+    value_type: integer
+    operators: [">", ">=", "<", "<=", "="]
+    sql_handler: historical_success_order_count
+  register_days:
+    label: 注册天数
+    value_type: integer
+    operators: [">", ">=", "<", "<=", "="]
+    sql_handler: register_days
+  register_date:
+    label: 注册日期
+    value_type: date
+    operators: [">", ">=", "<", "<=", "="]
+    sql_handler: register_date
+  historical_pay_tool:
+    label: 历史使用支付工具
+    value_type: enum
+    operators: ["="]
+    options: [bt, kj, xjk, xxhf, wx]
+    sql_handler: historical_pay_tool

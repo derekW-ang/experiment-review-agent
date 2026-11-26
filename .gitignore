@@ -1,0 +1,38 @@
+# 本地密钥与供应商配置，禁止提交
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Python与测试缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# 运行日志
+*.log
+logs/
+
+# IDE本地配置
+.idea/
+.vscode/
+
+# 本地运行数据与导出产物
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+outputs/
+
+# 内部开发归档，不作为公开项目文档
+/项目开发复盘与新对话上下文.md
+/outputs/项目全量梳理.md
+

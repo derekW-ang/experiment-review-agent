@@ -1,0 +1,6 @@
+primary_metric: jd_pay_gmv_per_user
+launch_minimum_lift: 0.02
+stop_threshold: -0.02
+mall_guardrail_minimum_lift: -0.01
+allocation_warning_tolerance: 0.10
+
